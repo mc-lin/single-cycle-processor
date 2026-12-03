@@ -1,0 +1,8 @@
+# Simulation build outputs
+build/
+*.vcd
+*_sim
+sim
+
+# macOS
+.DS_Store
